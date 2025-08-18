@@ -188,9 +188,9 @@ ee_prompt = """
 
 | Loại Bộ Dữ Liệu | Phương Pháp Của Chúng Tôi | InstructUIE | Cải Thiện |
 |------------------|----------------------------|-------------|-----------|
-| **NER (20 bộ dữ liệu)** | 86.28% | 85.22% | +1.06% |
-| **RE (8 bộ dữ liệu)** | 81.06% | 67.98% | +13.08% |
-| **EE (3 bộ dữ liệu)** | 87.47%/89.60% | 71.69%/66.46% | +15.78%/+23.14% |
+| **NER (20 bộ dữ liệu)** | **86.28%** | 85.22% | +1.06% |
+| **RE (8 bộ dữ liệu)** | **81.06%** | 67.98% | +13.08% |
+| **EE (3 bộ dữ liệu)** | **87.47%/89.60%** | 71.69%/66.46% | +15.78%/+23.14% |
 
 ### Hiệu Suất Zero-shot
 
@@ -231,7 +231,7 @@ Nếu bạn sử dụng công trình này trong nghiên cứu của mình, vui l
 ## 📧 Liên Hệ
 
 - **Tác giả**: Đặng Bá Quí
-- **Email**: [21130500@domain.com]
+- **Email**: [21130500@st.hcmuaf.edu.com]
 - **Trường**: Trường Đại học Nông Lâm TP HCM
 
 ## 📄 Lincese
@@ -243,7 +243,7 @@ Dự án này được cấp phép theo Giấy phép MIT - xem tệp [LICENSE](L
 - **Giảng viên hướng dẫn**: TS. Nguyễn Văn Dũ
 - **Đơn vị**: Khoa Công nghệ thông tin, Trường Đại học Nông Lâm TP HCM
 - **Frameworks**: Unsloth, Transformers, PEFT
-- **Mô hình gốc**: Meta's LLaMA-3.1-8B-Instruct
+- **Mô hình gốc**: LLaMA-3.1-8B-Instruct
 
 ---
 
