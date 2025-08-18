@@ -95,6 +95,7 @@ tqdm>=4.65.0
 ### 1. Chuẩn Bị Dữ Liệu
 
 Dữ liệu tôi sử dụng: [InstructUIE](https://github.com/BeyonderXX/InstructUIE)
+
 Chuẩn bị bộ dữ liệu theo định dạng yêu cầu:
 
 ```python
